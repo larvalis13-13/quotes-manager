@@ -1,0 +1,6 @@
+{
+  "db_file": "quotes.db",
+  "translation_delay": 1.0,
+  "export_filename": "quotes_export.csv",
+  "log_level": "INFO"
+}

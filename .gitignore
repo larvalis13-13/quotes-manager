@@ -1,0 +1,38 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== Build artifacts (PyInstaller) =====
+build/
+dist/
+*.spec
+
+# ===== Data files (личное) =====
+*.db
+*.log
+*.csv
+config.json
+
+# ===== Test & learning files =====
+check_env.py
+test_translate.py
+python step*.py
+read_qoutes*.py
+readme.txt
+quotes_export.csv
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
